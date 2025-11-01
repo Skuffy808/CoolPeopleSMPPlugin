@@ -1,0 +1,4 @@
+default-join-message: "&a%player% has joined the server!"
+player-join-messages:
+  Steve: "&bHey Steve! Welcome back!"
+  Alex: "&dWelcome back, Alex!"

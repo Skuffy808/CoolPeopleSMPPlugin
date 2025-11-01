@@ -1,0 +1,5 @@
+main: io.github.skuffy808.CoolPeopleSMPPlugin
+version: 1.0.0-SNAPSHOT
+name: CoolPeopleSMPPlugin
+author: Skuffy
+api-version: 1.21
